@@ -1502,5 +1502,42 @@
                 "timestamp": "2026-12-05 21:11:19"
             }
         }
+    },
+    "2026-12-06": {
+        "India": {
+            "02:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-06 02:53:14"
+            }
+        },
+        "Romania": {
+            "02:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-06 02:53:14"
+            }
+        },
+        "Hungary": {
+            "02:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-06 02:53:14"
+            }
+        },
+        "Czech Republic": {
+            "02:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-06 02:53:14"
+            }
+        },
+        "Mexico": {
+            "02:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-06 02:53:14"
+            }
+        }
     }
 }
