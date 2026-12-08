@@ -1663,6 +1663,11 @@
                 "agents": 0,
                 "status": "No Agents Available",
                 "timestamp": "2026-12-08 11:29:17"
+            },
+            "22:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-08 22:49:28"
             }
         },
         "Romania": {
@@ -1675,6 +1680,11 @@
                 "agents": 0,
                 "status": "No Agents Available",
                 "timestamp": "2026-12-08 11:29:17"
+            },
+            "22:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-08 22:49:28"
             }
         },
         "Hungary": {
@@ -1687,6 +1697,11 @@
                 "agents": 3,
                 "status": "Online",
                 "timestamp": "2026-12-08 11:29:17"
+            },
+            "22:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-08 22:49:28"
             }
         },
         "Czech Republic": {
@@ -1699,6 +1714,11 @@
                 "agents": 0,
                 "status": "No Agents Available",
                 "timestamp": "2026-12-08 11:29:17"
+            },
+            "22:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-08 22:49:28"
             }
         },
         "Mexico": {
@@ -1711,6 +1731,11 @@
                 "agents": 0,
                 "status": "No Agents Available",
                 "timestamp": "2026-12-08 11:29:17"
+            },
+            "22:00": {
+                "agents": 0,
+                "status": "No Agents Available",
+                "timestamp": "2026-12-08 22:49:28"
             }
         }
     }
